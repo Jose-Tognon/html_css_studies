@@ -11,6 +11,12 @@
         table{
             width: 500px;
             border-collapse: collapse;
+            position: relative;
+        }
+        table > thead > tr > th{
+            position: sticky;
+            top: 0;
+            background-color: #383838;
         }
         td,th{
             border: 1px solid black;
@@ -19,6 +25,9 @@
         }
         td.num{
             text-align: right;
+        }
+        tbody > tr:nth-child(2n){
+            background-color: lightgray;
         }
         caption{
             font-size: 1.5em;
